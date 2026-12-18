@@ -341,3 +341,7 @@ change pas son coût.
 ### Licence
 
 [MIT](LICENSE) © sad0.
+
+## Support
+
+Everything here is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/johnsad0) ☕ A tip gives no perks: no early access, no exclusive builds or features.
