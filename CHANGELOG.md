@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Linux: components are no longer skipped with WeiDU's `--no-case-fold` (EEex was not found).
+
 ## v1.2.1 (2026-10)
 
 - Weapon tooltips: THAC0 and damage per round no longer change with the weapon in hand (attacks per round read
